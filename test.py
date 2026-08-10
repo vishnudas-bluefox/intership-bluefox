@@ -1,22 +1,30 @@
-"""Print a triangle pattern where row n repeats the number n, n times.
-Sample: 1 / 2 2 / 3 3 3 / 4 4 4 4 / 5 5 5 5 5"""
+"""
+Starting from a positive integer, repeatedly apply: 
+if even, divide by 2; if odd, multiply by 3 and add 1.
+Count the steps until the value reaches 1.
 
+"""
 
-def print_triangle_using_for_loop(n):
-    for i in range(1,n+1):
-        for j in range(1,i+1):
-            print(i,end="")
+def steps_counter(num):
+    steps = 0
+    # while condition
+    while num != 1:
+        steps += 1
+        if num % 2 == 0:
+            print("the number is even")
+            num = num // 2 
+        else:
+            print("The nuber is odd")
+            num = num * 3 + 1 
+    else:
+        print(f"Steps: {steps}")
 
-        print("\n")
-
-def print_triangle_using_string(n):
-    for i in range(1,n+1):
-        print(str(i)*i, end="!")
-        print("\n")
-
-def main():
-    n = int(input("Enter the number of rows: "))
-    print_triangle_using_string(n)
-
+def main() :
+    num = int(input("Enter the number: "))
+    steps_counter(num)
+           
 main()
+
+
+
 
