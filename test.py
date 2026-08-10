@@ -1,18 +1,22 @@
+"""Print a triangle pattern where row n repeats the number n, n times.
+Sample: 1 / 2 2 / 3 3 3 / 4 4 4 4 / 5 5 5 5 5"""
 
 
-while True:
-    age = int(input("Enter your age: "))
+def print_triangle_using_for_loop(n):
+    for i in range(1,n+1):
+        for j in range(1,i+1):
+            print(i,end="")
 
-    result = "You are an adult" if age >= 18 else "You are a minor"
-    
+        print("\n")
 
-    print(result)
+def print_triangle_using_string(n):
+    for i in range(1,n+1):
+        print(str(i)*i, end="!")
+        print("\n")
 
+def main():
+    n = int(input("Enter the number of rows: "))
+    print_triangle_using_string(n)
 
-if age >= 18:
-    print("You are an adult")
-else:
-    print("You are a minor")
-
-
+main()
 
