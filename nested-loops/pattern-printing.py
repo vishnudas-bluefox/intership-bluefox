@@ -7,7 +7,7 @@ def print_triangle_using_for_loop(n):
         for j in range(1,i+1):
             print(i,end="")
 
-        print("\n")
+        print("hgfhgfh")
 
 def print_triangle_using_string(n):
     for i in range(1,n+1):
