@@ -1,0 +1,49 @@
+"""
+Starting from a positive integer, repeatedly apply: 
+if even, divide by 2; if odd, multiply by 3 and add 1.
+Count the steps until the value reaches 1.
+
+"""
+
+def steps_counter(num):
+    steps = 0
+    # while condition
+    while num != 1:
+        steps += 1
+        if num % 2 == 0:
+            print("the number is even")
+            num = num / 2 
+        else:
+            print("The nuber is odd")
+            num = num * 3 + 1 
+    else:
+        print(f"Steps: {steps}")
+
+def main() :
+    num = int(input("Enter the number: "))
+    steps_counter(num)
+           
+main()
+
+
+
+# need to check 
+def counts(n):
+    steps=0
+    while n != 1:
+        print("n is",n)
+        if n%2==0:
+            n=n/2
+        else:
+            n=3*n+1 
+        steps= steps + 1
+    return steps
+def main():
+    n=int(input("enter the number:"))
+    result=counts(n)
+    print(f"the steps count is {result}")
+main()
+
+
+
+# every_second = primes[0::2]
